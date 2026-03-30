@@ -1,0 +1,11 @@
+Eye_Contact,Mobile_Usage,Note_Taking,Attendance_Percentage,Speaking_in_Class,Yawn_Count,Head_Down,Distraction_Level,Sleep_Hours,Focus_Score,Attentive
+1,0,1,90,1,1,0,0,7,85,1
+0,1,0,60,0,5,1,2,5,40,0
+1,0,1,85,1,0,0,0,8,88,1
+0,1,0,55,0,6,1,1,6,45,0
+1,0,1,92,1,1,0,0,7,90,1
+0,1,0,50,0,7,1,2,4,35,0
+1,0,1,88,1,0,0,0,8,87,1
+0,1,0,65,0,5,1,2,5,42,0
+1,0,1,91,1,1,0,0,7,89,1
+0,1,0,58,0,6,1,2,5,38,0
